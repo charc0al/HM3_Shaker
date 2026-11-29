@@ -282,20 +282,6 @@
 						"originalEntity": "cafeb0e20c1ee0c8"
 					}
 				]
-			},
-			"exposedEntities": {
-				"Idle": {
-					"isArray": false,
-					"refersTo": ["cafe8ded82754865"]
-				},
-				"Rigged": {
-					"isArray": false,
-					"refersTo": ["cafe0d407b7825ec"]
-				},
-				"Sprung": {
-					"isArray": false,
-					"refersTo": ["cafe045caa751f81"]
-				}
 			}
 		},
 		"cafede4652dd1142": {
